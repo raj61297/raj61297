@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Rajendra Rathore
 
-<!--
-**raj61297/raj61297** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend and Webflow developer based in Gurugram, India. About 5 years of experience building responsive, production-ready websites, currently a Webflow Developer at CS Disco.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Webflow development: CMS collections, responsive builds, components, forms, custom embeds
+- Frontend: HTML5, CSS3, JavaScript
+- Figma-to-web conversion: Figma to HTML and Figma to Webflow
+- On-page SEO and performance: metadata, redirects, Core Web Vitals
+- UI/UX design: wireframes and mockups
+
+## Highlights
+
+- Grew organic search traffic by 242.8% at Cialfo through content and SEO work
+- Delivered landing pages with a new Point of Sale in half the expected time while meeting high page-performance standards
+- Webflow Certification exam, Layout (2022); Google UX Design Certificate (2021)
+
+## Elsewhere
+
+- Portfolio: https://rajendras-portfolio.webflow.io/
+- LinkedIn: https://linkedin.com/in/rajendra-rathore-01
